@@ -1,8 +1,8 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22%22%2C%22name%22%3A%22C%20Oates%22%2C%22email%22%3A%22oates1725%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Hardware%20Identification%22%2C%22desc%22%3A%22Hardware%20identification%20involves%20detecting%20and%20listing%20system%20components%20(CPU%2C%20GPU%2C%20motherboard%2C%20storage%2C%20network%20adapters)%20and%20retrieving%20unique%20identifiers%20such%20as%20hardware%20IDs%20(HWIDs)%2C%20serial%20numbers%2C%20UUIDs%2C%20and%20MAC%20addresses.%20These%20identifiers%20help%20diagnose%20issues%2C%20locate%20drivers%2C%20and%20verify%20device%20authenticity.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%7B%22name%22%3A%22Peripherals%20and%20Workstation%20Setup%22%2C%22desc%22%3A%22A%20complete%20peripherals%20and%20workstation%20setup%20blends%20ergonomic%20positioning%20with%20technical%20configuration%E2%80%94ensuring%20all%20devices%20are%20physically%20connected%2C%20drivers%20installed%2C%20networked%2C%20and%20secured%E2%80%94while%20maintaining%20a%20safe%2C%20comfortable%2C%20and%20productive%20workspace.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22Oates26%22%2C%22name%22%3A%22C%20Oates%22%2C%22email%22%3A%22oates1725%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%22Computer%20Hardware%22%2C%22Firewalls%22%2C%22VPN%22%2C%22DNS%22%2C%22Wi-Fi%22%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%7B%22name%22%3A%22Hardware%20Identification%22%2C%22desc%22%3A%22Hardware%20identification%20involves%20detecting%20and%20listing%20system%20components%20(CPU%2C%20GPU%2C%20motherboard%2C%20storage%2C%20network%20adapters)%20and%20retrieving%20unique%20identifiers%20such%20as%20hardware%20IDs%20(HWIDs)%2C%20serial%20numbers%2C%20UUIDs%2C%20and%20MAC%20addresses.%20These%20identifiers%20help%20diagnose%20issues%2C%20locate%20drivers%2C%20and%20verify%20device%20authenticity.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%222%22%3A%5B%7B%22name%22%3A%22Peripherals%20and%20Workstation%20Setup%22%2C%22desc%22%3A%22A%20complete%20peripherals%20and%20workstation%20setup%20blends%20ergonomic%20positioning%20with%20technical%20configuration%E2%80%94ensuring%20all%20devices%20are%20physically%20connected%2C%20drivers%20installed%2C%20networked%2C%20and%20secured%E2%80%94while%20maintaining%20a%20safe%2C%20comfortable%2C%20and%20productive%20workspace.%22%2C%22link%22%3A%22%22%2C%22status%22%3A%22complete%22%7D%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
-
+<img src="https://github.com/Oates26.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
 # Hi there, I'm C Oates
 
@@ -10,7 +10,7 @@
 
 *ITSA Student*
 
-[![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oates1725@gmail.com)
+[![GITHUB](https://img.shields.io/badge/GITHUB-%40Oates26-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Oates26) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oates1725@gmail.com)
 
 </div>
 
@@ -24,7 +24,9 @@
 
 ## Skills Learned
 
-*Select skills in the builder to display them here.*
+🖥️ Tech Essentials: ![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-0969da?style=flat-square)
+
+🌐 Networking & Security: ![DNS](https://img.shields.io/badge/DNS-0969da?style=flat-square) ![Firewalls](https://img.shields.io/badge/Firewalls-0969da?style=flat-square) ![VPN](https://img.shields.io/badge/VPN-0969da?style=flat-square) ![Wi-Fi](https://img.shields.io/badge/Wi--Fi-0969da?style=flat-square)
 
 ---
 
